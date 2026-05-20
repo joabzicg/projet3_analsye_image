@@ -1,0 +1,16 @@
+from pathlib import Path
+
+requirements = """# Projet MI206 - Segmentation d'un réseau vasculaire
+# Python recommandé: 3.10 ou 3.11
+
+numpy
+scipy
+matplotlib
+pillow
+scikit-image
+scikit-learn
+"""
+
+path = Path("/mnt/data/requirements.txt")
+path.write_text(requirements, encoding="utf-8")
+path

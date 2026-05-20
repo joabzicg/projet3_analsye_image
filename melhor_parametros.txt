@@ -1,0 +1,33 @@
+MELHOR RESULTADO
+================
+
+Accuracy  = 0.878620
+Recall    = 0.692864
+F1-score  = 0.774763
+IoU       = 0.523964
+AreaRatio = 0.981994
+Objective = 0.773673
+
+PARAMETROS
+==========
+clip_limit = 0.015
+bg_sigma = 12.0
+black_radii = [3, 5, 7, 11]
+white_radii = [3, 7, 11]
+sigmas_meijering = [1, 2, 3, 4]
+sigmas_sato = [1, 2, 3]
+sigmas_frangi = [2, 3, 4]
+w_bth = 0.08098163660891314
+w_dark = 0.06345328665879132
+w_mei = 0.16128676585731502
+w_sato = 0.1658280193474135
+w_frangi = 0.528450282840248
+w_white_penalty = 0.0
+weak_percentile = 88
+strong_percentile = 97
+min_size = 100
+hole_size = 20
+erode_radius = 0
+open_radius = 0
+close_radius = 0
+dilate_radius = 1
